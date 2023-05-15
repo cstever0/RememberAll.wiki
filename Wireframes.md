@@ -17,7 +17,7 @@
 
 ![Task Creation Modal - Notated](https://github.com/cstever0/RememberAll/assets/117415433/f8095ba9-38ac-404a-bcc1-18b4dcbf4aed)
 
-# Task Update Modal
+# Task Details Modal
 
 * This modal will hold the form for editing individual Tasks
 
@@ -28,6 +28,19 @@
 * This modal will be used to confirm the deletion of a task
 
 ![Delete Task Modal - Notated](https://github.com/cstever0/RememberAll/assets/117415433/5cfcdce7-8c53-44af-8c29-e63502eaf619)
+
+# Comments Section
+
+* The comments section is part of the Task Details Modal
+* It will hold the display comments for a task and allow new comments to be created or existing comments to be edited
+
+![Comment Section - Notated](https://github.com/cstever0/RememberAll/assets/117415433/ca6b942b-25bb-489f-8836-0e191e9afb13)
+
+# Delete Comment Modal
+
+* This modal will confirm the deletion of a comment
+
+![Delete Comment Modal - Notated](https://github.com/cstever0/RememberAll/assets/117415433/cfb68a77-1208-4fd0-8cf9-5b2a73ba1d2e)
 
 # Individual Project Details
 
