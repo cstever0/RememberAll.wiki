@@ -2,7 +2,7 @@
 
 * This will be similar to the landing page for new users or the login page users are redirected to on a successful logout
 
-![Example Splash Page](https://github.com/cstever0/RememberAll/assets/117415433/c1656398-e079-4611-ae9c-8b9706390ce5)
+![Splash Page - Notated](https://github.com/cstever0/RememberAll/assets/117415433/6ac5bd83-e86a-465a-9213-ae45aa8c9bc5)
 
 # User Profile Page
 
