@@ -23,6 +23,12 @@
 
 ![Edit Task Modal - Notated](https://github.com/cstever0/RememberAll/assets/117415433/ef39c27a-581e-4650-9fdd-20851ac8df5f)
 
+# Task Deletion Modal
+
+* This modal will be used to confirm the deletion of a task
+
+![Delete Task Modal - Notated](https://github.com/cstever0/RememberAll/assets/117415433/5cfcdce7-8c53-44af-8c29-e63502eaf619)
+
 # Individual Project Details
 
 * This page will display the tasks that are part of an individual project
@@ -34,3 +40,9 @@
 * This modal will hold the form for creating or updating the details of a project
 
 ![Create Project Modal - Notated](https://github.com/cstever0/RememberAll/assets/117415433/6c2564a7-3671-42bf-8587-ae2b24c5eb0b)
+
+# Deleting Project Modal
+
+* This modal will confirm the deletion of a project
+
+![Delete Project Modal - Notated](https://github.com/cstever0/RememberAll/assets/117415433/6cbd3800-26c0-40b0-bf55-360ccca79ac4)
