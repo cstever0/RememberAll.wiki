@@ -1,4 +1,4 @@
-![Initial DB Schema](https://github.com/cstever0/RememberAll/assets/117415433/54d50413-7ba0-40bd-8e2d-229c32e769dd)
+![Updated Schema](https://github.com/cstever0/RememberAll/assets/117415433/90afc59d-ff91-4955-a886-9c68dde5c4b0)
 
 # Backend Routes
 
