@@ -1,4 +1,4 @@
-![Updated Schema 3](https://github.com/cstever0/RememberAll/assets/117415433/04ffce40-488b-4144-b08b-9b5b74ab6522)
+
 
 # Backend Routes
 
